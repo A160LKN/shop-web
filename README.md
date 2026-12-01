@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml)
 
-**Русский** · [English](README.en.md)
+[EN](README.en.md)
 
 Фронтенд на React и TypeScript для моего бэкенда [Shop API](https://github.com/A160LKN/shop-api): каталог, корзина, оформление заказа с промокодом, оплата через платёжный шлюз, история заказов и админка. Вместе с Shop API — полноценное fullstack-приложение.
 

@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml)
 
-[Русский](README.md) · **English**
+[RU](README.md)
 
 A React and TypeScript frontend for my [Shop API](https://github.com/A160LKN/shop-api) backend: catalogue, cart, checkout with a promo code, payment through a payment gateway, order history and an admin panel. Together with Shop API it is a complete fullstack application. _Duken_ means "shop" in Kazakh.
 
