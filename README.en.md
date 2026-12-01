@@ -1,6 +1,6 @@
 # Duken — storefront and admin panel for an online shop
 
-[![CI](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml)
+[![CI](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-3d5f8a)](LICENSE)
 
 [RU](README.md)
 
@@ -9,6 +9,13 @@ A React and TypeScript frontend for my [Shop API](https://github.com/A160LKN/sho
 **[Open the shop →](https://shop-web-azure.vercel.app)** Admin sign-in: `admin@shop.kz` / `admin12345`, promo code `WELCOME10`, payments are simulated. The API runs on a free tier and sleeps when idle, so the first load can take up to a minute. The interface is in Russian.
 
 ![Catalogue](docs/screenshots/catalog.png)
+
+## About
+
+- **Purpose:** Storefront and admin for shop-api.
+- **Problem it solves:** The client must not drift from the API: types are generated from OpenAPI and checked against the running server.
+- **Who it is for:** Frontend developers and web QA engineers.
+- **Status:** Live demo on Vercel; maintained.
 
 ## Features
 
@@ -90,3 +97,9 @@ The API address is set with `VITE_API_URL` (see `.env.example`). After an API ch
 - **Vercel headers:** a strict CSP (own scripts only, requests only to our API), HSTS, no framing. Policy: [SECURITY.md](SECURITY.md).
 - **Every CI run:** npm audit, CodeQL and axe accessibility checks of the storefront, cart, orders and admin — in light and dark themes.
 - **What the checks found:** low-contrast status badge and active link, button names that did not match their visible text, a prohibited ARIA attribute, and a critical `tinypool` advisory (via Vitest 3). All fixed.
+
+## Authorship and license
+
+© 2026 Aibol Kazbayev. The source code is available under the MIT License ([LICENSE](LICENSE)): you may use, modify and distribute it provided the copyright notice is kept. The project name and visual identity are not licensed.
+
+Questions and suggestions — [aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/). Vulnerabilities — see the [security policy](SECURITY.md).

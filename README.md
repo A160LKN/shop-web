@@ -1,6 +1,6 @@
 # Дүкен — витрина и админка интернет-магазина
 
-[![CI](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml)
+[![CI](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/A160LKN/shop-web/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-3d5f8a)](LICENSE)
 
 [EN](README.en.md)
 
@@ -9,6 +9,13 @@
 **[Открыть магазин →](https://shop-web-azure.vercel.app)** Вход администратора: `admin@shop.kz` / `admin12345`, промокод `WELCOME10`, оплата учебная. API на бесплатном сервере засыпает после простоя, поэтому первая загрузка может идти до минуты.
 
 ![Каталог](docs/screenshots/catalog.png)
+
+## О проекте
+
+- **Назначение:** витрина и админка интернет-магазина для shop-api.
+- **Какую задачу решает:** клиент не должен расходиться с API: типы генерируются из OpenAPI и сверяются с работающим сервером.
+- **Для кого:** фронтенд-разработчики и QA веб-приложений.
+- **Статус:** демо опубликовано на Vercel; поддерживается.
 
 ## Что умеет
 
@@ -123,3 +130,9 @@ e2e/              — Playwright
   - npm audit нашёл критическую уязвимость в `tinypool` (через Vitest 3).
 
   Всё исправлено.
+
+## Авторство и лицензия
+
+© 2026 Айбол Казбаев. Исходный код открыт по лицензии MIT ([LICENSE](LICENSE)): его можно использовать, изменять и распространять при сохранении уведомления об авторских правах. Название проекта и его оформление лицензией не передаются.
+
+Вопросы и предложения — [aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/). Об уязвимостях — по [политике безопасности](SECURITY.md).
