@@ -6,6 +6,8 @@
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-02
+
 Совместимо с **Shop API 1.0.0**: схема клиента не менялась с 1.0.0, проверка контракта в CI прошла против `shop-api` `v1.0.0` (коммит `c1ead09`).
 
 ### Added
@@ -59,5 +61,6 @@
 - Типы API из OpenAPI-схемы (`openapi-typescript` + `openapi-fetch`), проверка контракта с настоящим API в CI; компонентные (Vitest, Testing Library, MSW) и E2E-тесты (Playwright).
 - Деплой на Vercel, лицензия MIT, шаблоны issue, Dependabot.
 
-[Unreleased]: https://github.com/A160LKN/shop-web/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/A160LKN/shop-web/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/A160LKN/shop-web/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/A160LKN/shop-web/releases/tag/v1.0.0
