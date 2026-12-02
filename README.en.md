@@ -98,6 +98,10 @@ The API address is set with `VITE_API_URL` (see `.env.example`). After an API ch
 - **Every CI run:** npm audit, CodeQL and axe accessibility checks of the storefront, cart, orders and admin — in light and dark themes.
 - **What the checks found:** low-contrast status badge and active link, button names that did not match their visible text, a prohibited ARIA attribute, and a critical `tinypool` advisory (via Vitest 3). All fixed.
 
+## Versions and releases
+
+Versions follow [Semantic Versioning](https://semver.org/); changes and the compatible Shop API version for each release are listed in [CHANGELOG.md](CHANGELOG.md) (in Russian) and published as [Releases](https://github.com/A160LKN/shop-web/releases). The version lives in `package.json`; a new version merged into `main` is released automatically. Rules: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Authorship and license
 
 © 2026 Aibol Kazbayev. The source code is available under the MIT License ([LICENSE](LICENSE)): you may use, modify and distribute it provided the copyright notice is kept. The project name and visual identity are not licensed.
