@@ -24,7 +24,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const queryClient = useQueryClient();
   const [token, setToken] = useState(tokenStore.get);
 
-  useEffect(() => tokenStore.subscribe(setToken), []);
+  // Токена не стало — из-за выхода или потому, что он истёк: чужие заказы не должны остаться в памяти
+  useEffect(
+    () =>
+      tokenStore.subscribe((next) => {
+        setToken(next);
+        if (next !== null) return;
+        for (const queryKey of [keys.orders, ['order'], keys.promos, keys.stats]) {
+          queryClient.removeQueries({ queryKey });
+        }
+      }),
+    [queryClient],
+  );
 
   const me = useQuery({
     queryKey: [...keys.me, token],
@@ -54,12 +65,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     [login],
   );
 
-  const logout = useCallback(() => {
-    tokenStore.set(null);
-    queryClient.removeQueries({ queryKey: keys.orders });
-    queryClient.removeQueries({ queryKey: ['order'] });
-    queryClient.removeQueries({ queryKey: keys.promos });
-  }, [queryClient]);
+  const logout = useCallback(() => tokenStore.set(null), []);
 
   const value = useMemo<AuthState>(
     () => ({
