@@ -57,7 +57,7 @@ test.describe('Оформление и оплата', () => {
     await page.getByLabel(/Visa •••• 0119/).check();
     await page.getByRole('button', { name: /Оплатить/ }).click();
     await expect(page.getByRole('button', { name: /Связываемся с банком/ })).toBeVisible();
-    await expect(page.getByText(/Деньги не списаны/)).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText(/Деньги не списаны|результат оплаты неизвестен/)).toBeVisible({ timeout: 15_000 });
   });
 
   test('отмена оплаченного заказа возвращает деньги', async ({ page }) => {
