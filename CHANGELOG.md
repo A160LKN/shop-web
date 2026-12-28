@@ -18,6 +18,7 @@
 ### Changed
 
 - Обновлены зависимости: `openapi-fetch` 0.14 → 0.17, `@playwright/test` 1.63 → 1.65, `vitest` и `@vitest/coverage-v8` 3 → 5, `globals` 16 → 17.
+- React Router 8 и шрифты Fontsource 6: страница загружает только WOFF2, набор файлов стал меньше. Для сборки нужен Node.js 22.22 или новее.
 
 ### Improved
 
