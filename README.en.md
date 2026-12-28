@@ -73,7 +73,7 @@ The tests found and closed two frontend defects:
 
 ## Running locally
 
-Requires Node.js 20+ and a running [Shop API](https://github.com/A160LKN/shop-api) (`docker compose up` in its folder).
+Requires Node.js 22.22+ and a running [Shop API](https://github.com/A160LKN/shop-api) (`docker compose up` in its folder).
 
 ```bash
 npm install

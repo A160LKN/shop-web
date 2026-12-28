@@ -77,7 +77,7 @@
 
 ## Запуск
 
-Нужны Node.js 20+ и запущенный [Shop API](https://github.com/A160LKN/shop-api) (`docker compose up` в его папке).
+Нужны Node.js 22.22+ и запущенный [Shop API](https://github.com/A160LKN/shop-api) (`docker compose up` в его папке).
 
 ```bash
 npm install
