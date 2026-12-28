@@ -39,13 +39,13 @@ it('шлюз не ответил — предупреждение, кнопка 
       appError(
         502,
         'payment_unavailable',
-        'Платёжный сервис не отвечает. Деньги не списаны — попробуйте ещё раз позже',
+        'Платёжный сервис не ответил, результат оплаты неизвестен. Попробуйте ещё раз — второй раз деньги не спишутся',
       ),
     ),
   );
   const { user } = renderPage(<PaymentPanel order={order()} onPaid={vi.fn()} />, { loggedIn: true });
   await user.click(screen.getByRole('button', { name: /Оплатить/ }));
-  expect(await screen.findByText(/Деньги не списаны — попробуйте ещё раз позже/)).toBeInTheDocument();
+  expect(await screen.findByText(/результат оплаты неизвестен/)).toBeInTheDocument();
   expect(screen.getByRole('button', { name: /Оплатить/ })).toBeEnabled();
 });
 
