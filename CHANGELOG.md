@@ -6,7 +6,9 @@
 
 ## [Unreleased]
 
-Совместимо с **Shop API 1.0.0**: схема клиента не менялась с 1.0.0, проверка контракта в CI прошла против `shop-api` `v1.0.0` (коммит `c1ead09`).
+## [1.1.0] - 2026-12-28
+
+Совместимо с **Shop API 1.0.0–1.0.2**: от 1.0.0 до 1.0.2 в схеме API изменился только номер версии. Сверено со схемой работающего API 1.0.2, проверка контракта в CI проходит.
 
 ### Added
 
@@ -17,7 +19,7 @@
 
 ### Changed
 
-- Обновлены зависимости: `openapi-fetch` 0.14 → 0.17, `@playwright/test` 1.63 → 1.65, `vitest` и `@vitest/coverage-v8` 3 → 5, `globals` 16 → 17.
+- Обновлены зависимости: `openapi-fetch` 0.14 → 0.17, `@playwright/test` 1.63 → 1.66, `vitest` и `@vitest/coverage-v8` 3 → 5, `globals` 16 → 17, `jsdom` 26 → 31.
 - React Router 8 и шрифты Fontsource 6: страница загружает только WOFF2, набор файлов стал меньше. Для сборки нужен Node.js 22.22 или новее.
 
 ### Improved
@@ -37,7 +39,7 @@
 <details>
 <summary>Технические подробности</summary>
 
-- CSP: `default-src 'self'`, скрипты только свои, `connect-src` — только адрес API на Render, `frame-ancestors 'none'`; шрифты `data:` разрешены после проверки на живом сайте (они встраиваются в CSS при сборке).
+- CSP: `default-src 'self'`, скрипты только свои, `connect-src` — только адрес API на Render, `frame-ancestors 'none'`; шрифты `data:` разрешены, потому что самые мелкие файлы WOFF2 сборка встраивает прямо в CSS (в этой версии их восемь); остальные загружаются с самого сайта.
 - `minimatch` поднят через `overrides` для `@typescript-eslint/typescript-estree`; `cross-spawn` — обновлением `package-lock.json` (GHSA-ghv9-86vm).
 - Обновление Dependabot до `vitest` 5.1.0 сначала откатили: `@vitest/coverage-v8` 3 требовал `vitest` 3, и `npm ci` падал с `ERESOLVE`; затем обе библиотеки подняли до 5 вместе. Vitest 5 строже считает покрытие, пороги — `lines 75, branches 75, functions 70`.
 - YAML в `.github` отформатирован по конфигу Prettier проекта; Dependabot не предлагает мажорные обновления библиотек и группирует обновления Actions.
@@ -64,5 +66,6 @@
 - Типы API из OpenAPI-схемы (`openapi-typescript` + `openapi-fetch`), проверка контракта с настоящим API в CI; компонентные (Vitest, Testing Library, MSW) и E2E-тесты (Playwright).
 - Деплой на Vercel, лицензия MIT, шаблоны issue, Dependabot.
 
-[Unreleased]: https://github.com/A160LKN/shop-web/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/A160LKN/shop-web/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/A160LKN/shop-web/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/A160LKN/shop-web/releases/tag/v1.0.0
